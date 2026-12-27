@@ -14,6 +14,7 @@ async def suprise(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 
 
 load_dotenv()
+
 app = Application.builder().token(os.environ["TELEGRAM_BOT_TOKEN"]).build()
 app.add_handler(CommandHandler("ping", ping))
 app.add_handler(CommandHandler("suprise", suprise))
