@@ -1,0 +1,1 @@
+İleride README.md yazılacak.
